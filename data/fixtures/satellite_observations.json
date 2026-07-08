@@ -1,0 +1,52 @@
+[
+  {
+    "date": "2026-06-04",
+    "site": "Gashuunsukhait",
+    "metric": "truck_queue_km",
+    "value": 8.2,
+    "unit": "km",
+    "scene_id": "S2A_MSIL2A_20260604T033541",
+    "source_id": "sat-s2",
+    "confidence": "B"
+  },
+  {
+    "date": "2026-06-14",
+    "site": "Gashuunsukhait",
+    "metric": "truck_queue_km",
+    "value": 6.9,
+    "unit": "km",
+    "scene_id": "S2B_MSIL2A_20260614T033539",
+    "source_id": "sat-s2",
+    "confidence": "B"
+  },
+  {
+    "date": "2026-06-19",
+    "site": "Gashuunsukhait",
+    "metric": "truck_queue_km",
+    "value": 4.1,
+    "unit": "km",
+    "scene_id": "S2A_MSIL2A_20260619T033542",
+    "source_id": "sat-s2",
+    "confidence": "B"
+  },
+  {
+    "date": "2026-06-29",
+    "site": "Gashuunsukhait",
+    "metric": "truck_queue_km",
+    "value": 5.3,
+    "unit": "km",
+    "scene_id": "S2B_MSIL2A_20260629T033540",
+    "source_id": "sat-s2",
+    "confidence": "B"
+  },
+  {
+    "date": "2026-06-19",
+    "site": "Ganqimaodu",
+    "metric": "stockpile_area_m2",
+    "value": 412000,
+    "unit": "m2",
+    "scene_id": "S2A_MSIL2A_20260619T033542",
+    "source_id": "sat-s2",
+    "confidence": "B"
+  }
+]

@@ -1,0 +1,13 @@
+# SAMPLE field report — illustrative data, not a real observation.
+date: 2026-06-21
+reporter_id: str-gs-01
+location: Gashuunsukhait border zone
+topic: truck queue and customs processing
+confidence: B
+corroborated_by: sat-s2
+text: >
+  Queue on the Mongolian side noticeably shorter than early June; transport
+  dispatchers report customs processing back to roughly 900-1,100 trucks/day
+  after the early-June inspection slowdown. Two large coal carriers said
+  July bookings are being held back pending word on the Ganqimaodu lane
+  maintenance schedule.

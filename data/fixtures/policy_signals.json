@@ -1,0 +1,26 @@
+[
+  {
+    "date": "2026-06-20",
+    "jurisdiction": "Mongolia",
+    "title_original": "Нүүрсний экспортын бирж арилжааны журамд нэмэлт өөрчлөлт оруулах тухай",
+    "language": "mn",
+    "summary_en": "The Ministry of Mining published draft amendments to the coal export exchange trading rules, proposing that spot lots below 10,000 t clear through the exchange from Q4 2026.",
+    "expected_impact": "Would push more small-lot coking coal volume onto exchange pricing, compressing off-exchange border price discounts.",
+    "source_url": "https://example.invalid/sample-mn-coal-exchange",
+    "source_id": "med-mn-montsame",
+    "source_type": "media",
+    "confidence": "B"
+  },
+  {
+    "date": "2026-06-25",
+    "jurisdiction": "China (Inner Mongolia)",
+    "title_original": "甘其毛都口岸货运通道维护施工公告",
+    "language": "zh",
+    "summary_en": "Bayannur port authority announced maintenance works on two of the Ganqimaodu freight lanes from 2026-07-05 to 2026-07-12, with throughput expected to be reduced during the works.",
+    "expected_impact": "Short-term throughput constraint at GS-GM in early July; watch for queue build-up on the Mongolian side.",
+    "source_url": "https://example.invalid/sample-cn-gm-maintenance",
+    "source_id": "med-cn-bayannur",
+    "source_type": "media",
+    "confidence": "B"
+  }
+]

@@ -1,0 +1,17 @@
+date,crossing,commodity,direction,volume_tonnes,truck_count,source_id,confidence
+2026-06-02,Gashuunsukhait,coking_coal,export,182000,1350,mn-customs,B
+2026-06-05,Gashuunsukhait,coking_coal,export,176500,1310,mn-customs,B
+2026-06-08,Gashuunsukhait,coking_coal,export,168200,1245,mn-customs,B
+2026-06-11,Gashuunsukhait,coking_coal,export,171800,1270,mn-customs,B
+2026-06-14,Gashuunsukhait,coking_coal,export,165400,1220,mn-customs,B
+2026-06-17,Gashuunsukhait,coking_coal,export,158900,1180,mn-customs,B
+2026-06-20,Gashuunsukhait,coking_coal,export,149600,1105,mn-customs,B
+2026-06-23,Gashuunsukhait,coking_coal,export,144200,1070,mn-customs,B
+2026-06-26,Gashuunsukhait,coking_coal,export,151300,1120,mn-customs,B
+2026-06-29,Gashuunsukhait,coking_coal,export,155800,1150,mn-customs,B
+2026-06-03,Gashuunsukhait,copper_concentrate,export,21400,165,mn-customs,B
+2026-06-09,Gashuunsukhait,copper_concentrate,export,22800,175,mn-customs,B
+2026-06-15,Gashuunsukhait,copper_concentrate,export,20900,160,mn-customs,B
+2026-06-18,Gashuunsukhait,copper_concentrate,export,23600,180,mn-customs,B
+2026-06-24,Gashuunsukhait,copper_concentrate,export,24100,185,mn-customs,B
+2026-06-30,Gashuunsukhait,copper_concentrate,export,23200,178,mn-customs,B

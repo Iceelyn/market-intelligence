@@ -1,0 +1,7 @@
+date,commodity,location,basis,price,currency,unit,source_id,source_type,confidence
+2026-06-05,coking_coal,Ganqimaodu,DAP Ganqimaodu,1180,CNY,t,med-cn-sxcoal,media,B
+2026-06-12,coking_coal,Ganqimaodu,DAP Ganqimaodu,1155,CNY,t,med-cn-sxcoal,media,B
+2026-06-19,coking_coal,Ganqimaodu,DAP Ganqimaodu,1120,CNY,t,med-cn-sxcoal,media,B
+2026-06-26,coking_coal,Ganqimaodu,DAP Ganqimaodu,1105,CNY,t,med-cn-sxcoal,media,B
+2026-06-10,copper_concentrate,Ganqimaodu,TC benchmark reference,21,USD,dmt,med-cn-smm,media,B
+2026-06-25,copper_concentrate,Ganqimaodu,TC benchmark reference,18,USD,dmt,med-cn-smm,media,B
